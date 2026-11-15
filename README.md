@@ -3,7 +3,7 @@
 ## Tech Stack
 
 ### UI Designer
-Figma
+* Figma
 
 ### Frontend
 * **Next.js**
